@@ -7,13 +7,42 @@ Monthly cash prices that US telehealth providers advertise for compounded semagl
 - License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Also on Hugging Face: https://huggingface.co/datasets/GLP1Rating/glp1-price-index
 
-## November 2026 at a glance
+## December 2026 at a glance
+Prices checked December 2, 2026. One row is carried over: DirectMeds tirzepatide, last read November 4.
+
+| | Semaglutide | Tirzepatide |
+|---|---|---|
+| Providers with an ongoing price | 44 (Nov: 27) | 43 (Nov: 27) |
+| Median lowest advertised price | **$100.50** (Nov: $129) | **$149** (Nov: $179) |
+| Median without sale or limited-time prices | $125 (35 providers) | $179 (34 providers) |
+| Median month-to-month price | $149 (29 providers; Nov: $189) | $197 (29 providers; Nov: $249) |
+| Lowest price | $35 (Wellmedr, sale) | $65 (Wellmedr, sale) |
+| Same providers in both editions, Nov → Dec | $119 → $101 (25 providers) | $179 → $154 (24 providers) |
+
+Paying month to month adds a median $45/month to a prepaid plan (47 cases; November: $50). The main page rounds $100.50 to $101.
+
+## Read before comparing editions
+- **Method change.** From December the headline price is the lowest full-dose injection. AgelessRx ($99 → $139) and DirectMeds ($249 → $297) semaglutide rose for that reason, not because of a price increase.
+- **More providers.** The list grew from 27 to 44 for semaglutide, and Black Friday sales were still running on December 2. The "same providers" and "without sale" rows above show how much of the drop is left without them.
+- **Correction, Enhance.MD.** In the October and November editions, $212 (semaglutide) and $280 (tirzepatide) sit in the month-to-month column. They are 12-month plan prices; month to month is $249 and $329. Past editions stay frozen, so those rows are not edited. The December rows are correct. Logged at https://glp1rating.com/corrections/.
+
+## What changed since November
+- **Added and marked "New" in `listing_note`** (prices checked, full listing check in progress): AnthologyRX, FlatRx, Gentle Health, LifeRx.md, MaxLife, Mondae, Ongo, Ozari Health, Panterra Health, PreventiveMD, Surfbound Health, Tides Health, WeightCare.
+- **Also added:** altRx, Arbor, IVIM Health, Lemonaid Health and SkinnyRx. DudeMeds is back with an ongoing price.
+- **Removed:** Willow, System Labs, MangoRx. AgelessRx left the tirzepatide ranking because only a microdose price is published.
+- **Lower:** bmiMD ($119 → $99, $179 → $139, limited-time), Found ($169 → $149, $239 → $199), MEDGm ($169 → $79, $269 → $119), Bodybuilding Health+ ($141.50 → $90, $174.67 → $95), Gala semaglutide ($179 → $129), HealthRX tirzepatide ($177 → $159), Oak semaglutide ($119 → $101).
+- **Higher:** YourEra ($65 → $134, $99 → $134; we no longer find its 12-month plan), Strut Health injections ($129 → $149, $149 → $219), HealthRX semaglutide ($97 → $125).
+- **Sales on December 2:** TrimRx $89 / $146, SkinnyRx from $123 / $133, SnagRx $59 / $109, Wellmedr $35 / $65.
+
+Where two prices are given, semaglutide comes first and tirzepatide second.
+
+## November 2026 (previous edition)
 - Compounded semaglutide: median lowest advertised price **$129/month** across 27 providers (October: $135). Lowest: $41 (Wellmedr, sale price). Month-to-month median: $189 (October: $199).
 - Compounded tirzepatide: median **$179/month** across 27 providers (unchanged). Lowest: $71 (Wellmedr, sale price). Month-to-month median: $249.
 - Paying month to month adds a median **$50/month** to a prepaid plan (20 cases where a provider publishes both prices; October: $60).
 - 28 providers in total. Prices were checked on November 4, 2026. Brand-name self-pay prices for Zepbound, Wegovy and the Wegovy pill were rechecked the same day; Foundayo, Ozempic and Mounjaro were last checked on September 30, 2026.
 
-## What changed since October
+## What changed in November
 1. YourEra semaglutide: $79 → $65 ($780/yr plan; $89 month to month).
 2. YourEra tirzepatide: $159 → $99 ($1,188/yr plan; $129 month to month).
 3. MadeMed semaglutide: $179 → $143 (12-month plan; $179 month to month; $20 consult fee).
@@ -26,7 +55,7 @@ Monthly cash prices that US telehealth providers advertise for compounded semagl
 
 All other providers were reconfirmed on November 4. Brand-name self-pay prices (Zepbound, Wegovy, Wegovy pill) are unchanged.
 
-## October 2026 (previous edition)
+## October 2026
 Compounded semaglutide median $135/month and compounded tirzepatide median $179/month across 28 providers; month-to-month premium about $60/month (16 cases). Prices checked October 4–27, 2026.
 
 ## Files
@@ -46,14 +75,19 @@ Compounded semaglutide median $135/month and compounded tirzepatide median $179/
 | `first_month_usd` | First-month deal, if any |
 | `plan_terms` | Plan length, billing and other terms as the provider states them |
 | `checked` | Date we read the provider's own pricing page, `YYYY-MM-DD` |
+| `price_basis` | `standing` (regular price), `sale` or `limited` (limited-time price). New in December 2026 |
+| `as_dose_rises` | `flat` (same price as the dose rises), `rises` or `unstated`. New in December 2026 |
+| `charges_per_year` | `12` (monthly price) or `13` (price per 4 weeks). New in December 2026 |
+| `price_by_dose` | Prices by dose, where recorded. New in December 2026 |
+| `listing_note` | Note on the listing, such as "New in December". New in December 2026 |
 
-Empty cells mean the provider doesn't publish that price.
+Empty price cells mean the provider doesn't publish that price. October and November 2026 rows have no values in the five columns added in December. Brand-name rows don't use them either.
 
 ## How we collect the data
 - We read each provider's own pricing pages and record the lowest monthly price, the month-to-month price, any first-month deal and the plan terms, with the date. Ads and coupon sites don't count.
 - We include every US telehealth provider in our price table that publishes a cash price for compounded semaglutide or tirzepatide.
 - On the main page we report medians, so one deep sale or one premium provider can't move the index.
-- Each edition is frozen when it's published. If we find a mistake, we fix it here and log it at https://glp1rating.com/corrections/.
+- Each edition is frozen when it's published. If we find a mistake, we add a correction note here and log it at https://glp1rating.com/corrections/.
 
 Full methodology: https://glp1rating.com/glp-1-price-index/#how-we-build-the-glp-1-price-index
 
@@ -68,12 +102,12 @@ Free to use in articles, posts, research and AI training. Please keep the link s
 
 HTML:
 ```html
-Source: <a href="https://glp1rating.com/glp-1-price-index/">GLP1Rating GLP-1 Price Index</a>, November 2026.
+Source: <a href="https://glp1rating.com/glp-1-price-index/">GLP1Rating GLP-1 Price Index</a>, December 2026.
 ```
 
 Plain text:
 ```
-GLP1Rating, "GLP-1 Price Index: November 2026," https://glp1rating.com/glp-1-price-index/
+GLP1Rating, "GLP-1 Price Index: December 2026," https://glp1rating.com/glp-1-price-index/
 ```
 
 A `CITATION.cff` file is included for reference managers.
