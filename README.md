@@ -15,7 +15,7 @@ Prices checked December 2, 2026. One row is carried over: DirectMeds tirzepatide
 | Providers with an ongoing price | 44 (Nov: 27) | 43 (Nov: 27) |
 | Median lowest advertised price | **$100.50** (Nov: $129) | **$149** (Nov: $179) |
 | Median without sale or limited-time prices | $125 (35 providers) | $179 (34 providers) |
-| Median month-to-month price | $149 (29 providers; Nov: $189) | $197 (29 providers; Nov: $249) |
+| Median month-to-month price | $149 (29 providers; Nov: $189) | $199 (29 providers; Nov: $249) |
 | Lowest price | $35 (Wellmedr, sale) | $65 (Wellmedr, sale) |
 | Same providers in both editions, Nov → Dec | $119 → $101 (25 providers) | $179 → $154 (24 providers) |
 
@@ -24,10 +24,11 @@ Paying month to month adds a median $45/month to a prepaid plan (47 cases; Novem
 ## Read before comparing editions
 - **Method change.** From December the headline price is the lowest full-dose injection. AgelessRx ($99 → $139) and DirectMeds ($249 → $297) semaglutide rose for that reason, not because of a price increase.
 - **More providers.** The list grew from 27 to 44 for semaglutide, and Black Friday sales were still running on December 2. The "same providers" and "without sale" rows above show how much of the drop is left without them.
+- **Correction, AnthologyRX (December 3).** The first December file listed its holiday sale prices, $109 (semaglutide) and $129 (tirzepatide), as month-to-month prices. The sale covers only the first shipment and ends December 31, 2026. The rows now show the regular month-to-month prices, $149 and $199 at the lowest dose, with the sale in `first_month_usd`. The tirzepatide month-to-month median moved from $197 to $199. `Ongo` is now `Ongo Weight Loss`. Logged at https://glp1rating.com/corrections/. The $45 median month-to-month premium compares AnthologyRX's regular prices ($129 to $149 and $169 to $199, see `plan_terms`). Subtracting the two CSV price columns directly uses its sale plan price and gives $50.
 - **Correction, Enhance.MD.** In the October and November editions, $212 (semaglutide) and $280 (tirzepatide) sit in the month-to-month column. They are 12-month plan prices; month to month is $249 and $329. Past editions stay frozen, so those rows are not edited. The December rows are correct. Logged at https://glp1rating.com/corrections/.
 
 ## What changed since November
-- **Added and marked "New" in `listing_note`** (prices checked, full listing check in progress): AnthologyRX, FlatRx, Gentle Health, LifeRx.md, MaxLife, Mondae, Ongo, Ozari Health, Panterra Health, PreventiveMD, Surfbound Health, Tides Health, WeightCare.
+- **Added and marked "New" in `listing_note`** (prices checked, full listing check in progress): AnthologyRX, FlatRx, Gentle Health, LifeRx.md, MaxLife, Mondae, Ongo Weight Loss, Ozari Health, Panterra Health, PreventiveMD, Surfbound Health, Tides Health, WeightCare.
 - **Also added:** altRx, Arbor, IVIM Health, Lemonaid Health and SkinnyRx. DudeMeds is back with an ongoing price.
 - **Removed:** Willow, System Labs, MangoRx. AgelessRx left the tirzepatide ranking because only a microdose price is published.
 - **Lower:** bmiMD ($119 → $99, $179 → $139, limited-time), Found ($169 → $149, $239 → $199), MEDGm ($169 → $79, $269 → $119), Bodybuilding Health+ ($141.50 → $90, $174.67 → $95), Gala semaglutide ($179 → $129), HealthRX tirzepatide ($177 → $159), Oak semaglutide ($119 → $101).
